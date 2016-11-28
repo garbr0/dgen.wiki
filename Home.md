@@ -10,7 +10,7 @@ Some ideas and intentions are to implement a system that facilitates:
 
 # Design principals
 * Use open source software
-* Leverage existing tools
+* Leverage existing tools to facilitate integration with other open source technologies
 * Provide an interface that will be comfortable to pentesters (i.e. text based, command line driven)
 * Allow testers to focus on writing reports without worrying about formatting
 
