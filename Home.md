@@ -25,18 +25,18 @@ Some ideas and intentions are to implement a system that facilitates:
   * Local repositories for each user
   * A master repository for a team
 * Repositories should be able to communicate over a remote network connection
-* * Centralised authentication should be supported for comms to master repos
+  * Centralised authentication should be supported for comms to master repos
 * Authentication is required for remote network comms
 * Users should be able to:
-* * Push to a master repo 
-* * Pull from another users local repo
+  * Push to a master repo 
+  * Pull from another users local repo
 
 ## Documents
 * The application should allow users to create a document from smaller, related fragments.
 * Each fragment should have an arbitrary structure, consisting of headings, subheadings and the document elements described below.
 * Each document should have an optional title, change history, and appendices
 * It must be possible to specify the order of fragments when constructing a document
-* * The default order will be alphabetical (ascending)
+  * The default order will be alphabetical (ascending)
 * Documents and fragments must support the use of arbitrarily named variables
 * It should be possible to pre-populate a fragment using a template
 
@@ -51,7 +51,7 @@ The application should allow searching by:
 Pentest reports should have the following structure
 * Title page
 * Change history
-* * Manual to start, but automatically generated based on change history later
+  * Manual to start, but automatically generated based on change history later
 * Exec summary - this can be partially prepopulated
 * Introduction - this can be partially prepopulated
 * Findings - this can be partially prepopulated
