@@ -20,10 +20,16 @@ Some ideas and intentions are to implement a system that facilitates:
 
 # Requirements
 ## Repositories
-* The application should support multiple repositories.
-** A master repository containing all reports
-** Local repositories for each user
+* The application must support multiple repositories for different users to facilitate collaboration
+* A repository can be either:
+* * Local repositories for each user
+* * A master repository for a team
 * Repositories should be able to communicate over a remote network connection
+* * Centralised authentication should be supported for comms to master repos
+* Authentication is required for remote network comms
+* Users should be able to:
+* * Push to a master repo 
+* * Pull from another users local repo
 
 ## Documents
 * The application should allow users to create a document from smaller, related fragments.
@@ -106,7 +112,3 @@ Nessus
 Nmap
 Burp Suite Pro
 
-## Authentication
-* The application should require authentication for remote operations
-* The application should support MFA over remote connections.
-* The application should support integration with existing authentication infrastructure (LDAP)
