@@ -1,18 +1,22 @@
 # Goals
+Kenobe's goal is to be a document automation system built for pentesters by pentesters.
+
 Some ideas and intentions are to implement a system that facilitates:
-* Real time collaboration between multiple testers on a client engagement.
-* Allows for easy searching of past findings and reports
+* Collaboration between users working on a project.
+* Allows for easy searching of previous documents
 * Collection of statistics
-* Reduce reporting time
-* Improve report consistency
-* Change management and quality assurance
+* Reduce documentation time
+* Improve consistency
+* Provide change management and quality assurance functions
 * Streamline collection and storage of test data/logs
 
 # Design principals
 * Use open source software
-* Leverage existing tools to facilitate integration with other open source technologies
-* Provide an interface that will be comfortable to pentesters (i.e. text based, command line driven)
-* Allow testers to focus on writing reports without worrying about formatting
+* Leverage existing technologies
+* Maintain a module design to facilitate integration with a testers tools of choice
+* Remain OS agnostic
+* Provide an interface that will be comfortable to tech folk (i.e. text based, command line driven)
+* Allow folk to focus on writing reports without worrying about formatting
 
 # Requirements
 ## Findings
