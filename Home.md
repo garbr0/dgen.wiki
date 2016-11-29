@@ -22,8 +22,8 @@ Some ideas and intentions are to implement a system that facilitates:
 ## Repositories
 * The application must support multiple repositories for different users to facilitate collaboration
 * A repository can be either:
-* * Local repositories for each user
-* * A master repository for a team
+  * Local repositories for each user
+  * A master repository for a team
 * Repositories should be able to communicate over a remote network connection
 * * Centralised authentication should be supported for comms to master repos
 * Authentication is required for remote network comms
