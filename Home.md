@@ -1,5 +1,5 @@
 # Goals
-Kenobe's goal is to be a document automation system built for pentesters by pentesters.
+Yarg (Yet Another Report Generator)'s goal is to be a document automation system built for pentesters by pentesters.
 
 Some ideas and intentions are to implement a system that facilitates:
 * Collaboration between users working on a project.
