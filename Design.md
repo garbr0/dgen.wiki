@@ -8,5 +8,27 @@
 * * config.yamls will be used to store statistical information for findings
 
 # Interface
+yarg will consist of the following commands:
 
-.
+## Initialise new repository
+* as master
+`yarg init master`
+* as local
+'yarg init local`
+
+## Configuration
+* set mater repo
+`yarg config mater [repo]`
+
+## Search features
+* search the repository 
+* * search for text and file-names
+`yarg search text [text]`
+* * search for variable names and values
+`yarg search var [text]`
+
+## Working with documents
+* commit files back to yarg (wildcard support)
+`yarg commit [files]`
+* pull project from another user
+`yarg get `
