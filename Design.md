@@ -10,21 +10,22 @@
 # Interface
 yarg will consist of the following commands:
 
-## Initialise new repository
-* as master
+## Initialise new
+* repository as master
 `yarg init master`
-* as local
-'yarg init local`
+* repository as local
+`yarg init local`
+* project
+`yarg init project [name]`
 
 ## Configuration
 * set mater repo
-`yarg config mater [repo]`
+`yarg config master [repo]`
 
 ## Search features
-* search the repository 
-* * search for text and file-names
+* search for text and file-names
 `yarg search text [text]`
-* * search for variable names and values
+* search for variable names and values
 `yarg search var [text]`
 
 ## Working with documents
