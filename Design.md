@@ -29,7 +29,7 @@ yarg will consist of the following commands:
 ## Working with repositories
 * set mater repo
 `yarg config master [repo]`
-* commit files back to yarg (wildcard support)
+* commit files back to yarg, creating a new version for change history/document control (wildcard support)
 `yarg commit [files]`
 * pull project from another user (defaults to current dir)
 `yarg pull [repo] [project]`
@@ -40,10 +40,10 @@ yarg will consist of the following commands:
 
 ## Report generation
 * generate report in HTML
-`yarg gen html`
+`yarg gen html [filename]`
 * generate report in PDF
-`yarg gen pdf`
+`yarg gen pdf [filename]`
 * change HTML stylesheet for project (default to current dir)
-`yarg style [stylesheet] [project]
+`yarg style [stylesheet] [project]`
 * change report template for project (default to current dir)
-`yarg template [template] [project]
+`yarg template [template] [project]`
